@@ -1,4 +1,5 @@
 # TestExcel.pro
+# git clone https://github.com/QtExcel/QXlsx.git
 
 TARGET = TestExcel
 TEMPLATE = app
